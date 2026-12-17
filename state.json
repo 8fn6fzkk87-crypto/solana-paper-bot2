@@ -1,12 +1,12 @@
 {
   "cash": 10.0,
   "sol": 0.0,
-  "reference_price": 54.5,
+  "reference_price": 56.27,
   "entry_price": null,
   "started_at": "2026-11-02T18:50:17.735208+00:00",
   "day": "2026-12-17",
   "day_start_equity": 10.0,
   "trades": [],
-  "last_scan": "2026-12-17T01:26:27.961159+00:00",
+  "last_scan": "2026-12-17T08:32:48.332891+00:00",
   "finished": true
 }
