@@ -1,9 +1,9 @@
 # Solana paper trading report
 
-Updated (UTC): 2026-12-25T21:21:43.694653+00:00
+Updated (UTC): 2026-12-26T02:23:27.055416+00:00
 Session finished: True
 Decision: HOLD
-SOL price: $60.9000
+SOL price: $61.2200
 Cash: $10.0000
 SOL (simulated): 0.00000000
 Equity: $10.0000
